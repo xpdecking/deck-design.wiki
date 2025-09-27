@@ -1,3 +1,5 @@
+# Deck Design in Newmarket, Ontario: A Complete Guide to Planning Your Perfect Outdoor Space
+
 Designing a deck is more than just choosing boards and railings — it's about creating a functional, comfortable, and beautiful space that fits your lifestyle. At [XP Decking](https://xpdecking.ca/), we’ve been helping homeowners in Newmarket and York Region bring their outdoor dreams to life for over 15 years. Whether you're starting fresh or upgrading an old structure, proper deck design makes all the difference.
 
 In this guide, we’ll walk you through the essentials of deck design, from layout ideas to material choices, and how we can help you build a space that’s both practical and stunning — right here in Ontario.
